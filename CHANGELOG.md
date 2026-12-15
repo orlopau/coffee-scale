@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.11.0] - 2026-12-15
+
 ### Added
 - Shot detection: the scale notices an espresso shot by itself. In the scale mode it switches to the espresso screen, on the espresso screen it starts the shot. The time counts from the pump start (the first drop minus the new Shot Offset setting, 7.0 s by default) and stops when the pump stops. Turn it on under Settings → Shot Detection; it is off by default.
 - When a shot ends, the espresso screen shows the whole shot: its curve, the last shot's curve dotted behind it, the time and the yield. While a shot runs, it shows the flow in g/s.
@@ -117,7 +119,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - First release.
 
-[unreleased]: https://github.com/orlopau/coffee-scale/compare/firmware-v1.10.0...HEAD
+[unreleased]: https://github.com/orlopau/coffee-scale/compare/firmware-v1.11.0...HEAD
+[1.11.0]: https://github.com/orlopau/coffee-scale/compare/firmware-v1.10.0...firmware-v1.11.0
 [1.10.0]: https://github.com/orlopau/coffee-scale/compare/firmware-v1.9.0...firmware-v1.10.0
 [1.9.0]: https://github.com/orlopau/coffee-scale/compare/firmware-v1.8.0...firmware-v1.9.0
 [1.8.0]: https://github.com/orlopau/coffee-scale/compare/firmware-v1.7.0...firmware-v1.8.0
