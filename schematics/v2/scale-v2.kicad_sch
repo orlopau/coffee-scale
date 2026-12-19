@@ -1,0 +1,249 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "507a924a-0fca-5cae-86b1-bbe88f899113")
+	(paper "A4")
+	(title_block
+		(title "Coffee Scale v2")
+		(rev "2.0-draft")
+		(company "Paul Orlob")
+	)
+	(lib_symbols)
+	(sheet
+		(at 114.3 40.64)
+		(size 60.96 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6e372221-e953-44ae-87f6-76b46101dedd")
+		(property "Sheetname" "USB, Charger and 3.3 V"
+			(at 114.3 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 114.3 71.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "scale-v2"
+				(path "/507a924a-0fca-5cae-86b1-bbe88f899113"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 96.52)
+		(size 60.96 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9a6c8413-7965-4bbb-bd0e-734f3ef2d8c7")
+		(property "Sheetname" "Load Cell"
+			(at 30.48 95.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "loadcell.kicad_sch"
+			(at 30.48 127.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "scale-v2"
+				(path "/507a924a-0fca-5cae-86b1-bbe88f899113"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 198.12 40.64)
+		(size 60.96 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "be1c1059-554b-42a3-9e9c-2b9e7ab4f0d2")
+		(property "Sheetname" "ESP32 and Flashing"
+			(at 198.12 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 198.12 71.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "scale-v2"
+				(path "/507a924a-0fca-5cae-86b1-bbe88f899113"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 114.3 96.52)
+		(size 60.96 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c84ceec2-3196-4bf4-9ed6-d1ab1e09be14")
+		(property "Sheetname" "Display, Encoder, Buzzer, Accelerometer"
+			(at 114.3 95.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ui.kicad_sch"
+			(at 114.3 127.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "scale-v2"
+				(path "/507a924a-0fca-5cae-86b1-bbe88f899113"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 40.64)
+		(size 60.96 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e76e8041-1f87-4fec-84f2-3c02617886fd")
+		(property "Sheetname" "Battery Input"
+			(at 30.48 39.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 30.48 71.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "scale-v2"
+				(path "/507a924a-0fca-5cae-86b1-bbe88f899113"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

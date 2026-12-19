@@ -31,3 +31,12 @@ fp-info-cache
 *.xml
 *.csv
 jlcpcb
+
+# Exported schematic PDFs
+*.pdf
+
+# KiCad 10 local history
+.history/
+
+# Pin check used while drawing the v2 schematic
+check_pins.py

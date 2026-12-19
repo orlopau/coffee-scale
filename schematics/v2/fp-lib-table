@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "scale-v2")(type "KiCad")(uri "${KIPRJMOD}/scale-v2.pretty")(options "")(descr "Parts of the scale that KiCad does not have"))
+)

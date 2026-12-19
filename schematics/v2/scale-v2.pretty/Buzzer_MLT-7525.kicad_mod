@@ -1,0 +1,192 @@
+(footprint "Buzzer_MLT-7525"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Passive magnetic SMD buzzer MLT-7525, 7.5 x 7.5 x 2.5 mm; land pattern from the Huawha MLT-7525 datasheet, 5.1 Soldering pattern: pads 1 (+, top left) and 2 (-, bottom left), two dummy pads right")
+	(tags "buzzer MLT-7525")
+	(property "Reference" "REF**"
+		(at 0 -5.3 0)
+		(layer "F.SilkS")
+		(uuid "57773c55-89cb-4361-af8f-7082f3af9b90")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Buzzer_MLT-7525"
+		(at 0 5.3 0)
+		(layer "F.Fab")
+		(uuid "48213430-5dbc-4763-b79a-eac573b05aa2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b168f30-80d4-4790-bb22-584499487798")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44b73704-4fe6-4caa-814b-3b56bb3abbcd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.695 -1.9)
+		(end -4.695 1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4f1cdea9-656e-4285-8496-376ebd728e0e")
+	)
+	(fp_line
+		(start 4.695 -1.9)
+		(end 4.695 1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0987146a-3f3a-4694-9451-33dfc59cd60b")
+	)
+	(fp_line
+		(start -4.95 -3.8)
+		(end 4.95 -3.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f37c07c7-43ed-4be8-b136-db592121bb13")
+	)
+	(fp_line
+		(start 4.95 -3.8)
+		(end 4.95 3.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5d6e0345-8968-409f-b796-bbde69a53d02")
+	)
+	(fp_line
+		(start 4.95 3.8)
+		(end -4.95 3.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4628d040-cf76-491a-9d4b-6c601f64b663")
+	)
+	(fp_line
+		(start -4.95 3.8)
+		(end -4.95 -3.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0be95b3e-1f53-41c1-b038-b1a776513111")
+	)
+	(fp_line
+		(start -3.75 -3.75)
+		(end 3.75 -3.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "65f2535b-780c-40c3-9e33-7c29510b8cd7")
+	)
+	(fp_line
+		(start 3.75 -3.75)
+		(end 3.75 3.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "acdcb9f3-1f51-4b2a-b382-b450a963c9ec")
+	)
+	(fp_line
+		(start 3.75 3.75)
+		(end -3.75 3.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8bbdd235-d4db-4e9e-8c06-52b9bb797d00")
+	)
+	(fp_line
+		(start -3.75 3.75)
+		(end -3.75 -3.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eb969fa5-4d6c-4982-9c6c-d9944892c045")
+	)
+	(fp_text user "+"
+		(at -5.695 -2.98)
+		(layer "F.SilkS")
+		(uuid "679f4017-c71d-4e9c-bd38-be652fbed521")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+			)
+		)
+	)
+	(pad "" smd rect
+		(at 3.795 -2.98)
+		(size 1.78 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b67e8258-2c96-45a3-9fc7-9029d91ee0bf")
+	)
+	(pad "" smd rect
+		(at 3.795 2.98)
+		(size 1.78 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a84cd05f-5138-4d3b-9870-6f559b71d3c0")
+	)
+	(pad "1" smd rect
+		(at -3.795 -2.98)
+		(size 1.78 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d8ccc3af-d2a2-4d95-b009-946fd4571a0d")
+	)
+	(pad "2" smd rect
+		(at -3.795 2.98)
+		(size 1.78 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "14f4bb47-305b-4ac2-b34b-7bf9fcc05475")
+	)
+	(embedded_fonts no)
+)
