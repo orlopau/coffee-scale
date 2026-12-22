@@ -1,0 +1,10 @@
+[project]
+name = "scale-case"
+version = "0.1.0"
+description = "Fit-check CAD model of the v2 coffee scale case"
+requires-python = ">=3.12,<3.13"
+dependencies = ["build123d", "pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -3788,7 +3788,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "scale-v2:HeatStake_2.8mm"
 			(at 222.25 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -3863,7 +3863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "scale-v2:HeatStake_2.8mm"
 			(at 186.69 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4016,7 +4016,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "scale-v2:HeatStake_2.8mm"
 			(at 168.91 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4598,7 +4598,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+		(property "Footprint" "scale-v2:HeatStake_2.8mm"
 			(at 204.47 39.37 0)
 			(hide yes)
 			(show_name no)

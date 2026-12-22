@@ -2676,7 +2676,7 @@
 		)
 		(uuid "1e7d4bde-903b-5f12-b11a-c00e031afbf0")
 	)
-	(text "Display pin order as delivered: GND, VCC, SCL, SDA\n(A-C bridged on every jumper). To change it, cut the A-C bridge with a\nknife and bridge C-B with solder: JP1/JP2 swap GND and VCC,\nJP3/JP4 swap SCL and SDA.\nNever bridge both positions of one jumper at once.\nBoth together would short 3.3 V to GND (JP1, JP2) or SCL to SDA (JP3, JP4)."
+	(text "Display pin order as delivered: GND, VCC, SCL, SDA (J4 pins 1..4).\nThe module is wired by hand: for a module with another pin order,\nswap the wires at J4."
 		(exclude_from_sim no)
 		(at 104.1 113.94 0)
 		(effects
@@ -2789,16 +2789,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 40.64) (xy 76.2 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07b60084-bb8e-51e3-a72c-0e4daa842da5")
-	)
-	(wire
-		(pts
 			(xy 154.94 57.15) (xy 154.94 64.77)
 		)
 		(stroke
@@ -2806,26 +2796,6 @@
 			(type default)
 		)
 		(uuid "0b9b8701-c374-500f-a087-40549aa07ef1")
-	)
-	(wire
-		(pts
-			(xy 88.9 81.28) (xy 93.98 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11af911e-442b-54f0-9cff-188ed0d2f7ed")
-	)
-	(wire
-		(pts
-			(xy 76.2 60.96) (xy 76.2 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bf6be5c-3a55-5527-b19f-9fc1b8763dfb")
 	)
 	(wire
 		(pts
@@ -2869,16 +2839,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 60.96) (xy 91.44 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3dd2e2a5-c7d6-5b8b-8c67-52f5efe531ca")
-	)
-	(wire
-		(pts
 			(xy 322.58 105.41) (xy 327.66 105.41)
 		)
 		(stroke
@@ -2886,16 +2846,6 @@
 			(type default)
 		)
 		(uuid "4a1b25c3-6ef6-5aee-91a8-24f7a418eedc")
-	)
-	(wire
-		(pts
-			(xy 91.44 40.64) (xy 91.44 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ae714ae-c1b2-5a6b-b355-fe4e42f917c3")
 	)
 	(wire
 		(pts
@@ -2959,16 +2909,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 40.64) (xy 91.44 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "751c6c48-d8a5-59cf-9341-34b74b92d7f5")
-	)
-	(wire
-		(pts
 			(xy 242.57 68.58) (xy 240.03 68.58)
 		)
 		(stroke
@@ -3019,16 +2959,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 64.77) (xy 83.82 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8649205e-e092-5a66-b291-c0396166370e")
-	)
-	(wire
-		(pts
 			(xy 242.57 76.2) (xy 227.33 76.2)
 		)
 		(stroke
@@ -3036,26 +2966,6 @@
 			(type default)
 		)
 		(uuid "8875d026-93fe-5636-bf8e-08f5f31f33e7")
-	)
-	(wire
-		(pts
-			(xy 78.74 40.64) (xy 76.2 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89c6fb0b-1c66-54a1-bf4b-e7ff72b7266a")
-	)
-	(wire
-		(pts
-			(xy 83.82 44.45) (xy 83.82 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b66deed-dc89-53d8-bd49-a89c7244bd10")
 	)
 	(wire
 		(pts
@@ -3086,26 +2996,6 @@
 			(type default)
 		)
 		(uuid "9214d76a-a776-57c8-88c3-0f7ba8cebfa2")
-	)
-	(wire
-		(pts
-			(xy 83.82 85.09) (xy 83.82 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "985cef22-df34-5d02-89f0-bea9307da643")
-	)
-	(wire
-		(pts
-			(xy 78.74 81.28) (xy 73.66 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b96e4e5-b177-51ac-a442-7eddc2e7464f")
 	)
 	(wire
 		(pts
@@ -3146,16 +3036,6 @@
 			(type default)
 		)
 		(uuid "ac55d77e-32d5-4da6-8c54-7a48915737d2")
-	)
-	(wire
-		(pts
-			(xy 83.82 105.41) (xy 83.82 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae07422a-6424-556c-b4e5-da4bedeefc56")
 	)
 	(wire
 		(pts
@@ -3259,16 +3139,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 101.6) (xy 93.98 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7fd94da-f542-5637-8014-6a4de8a4a9da")
-	)
-	(wire
-		(pts
 			(xy 273.05 66.04) (xy 278.13 66.04)
 		)
 		(stroke
@@ -3306,26 +3176,6 @@
 			(type default)
 		)
 		(uuid "cf2c7bf5-4a87-5d7e-ac9a-b8e7f8002d5b")
-	)
-	(wire
-		(pts
-			(xy 88.9 60.96) (xy 91.44 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcfa460e-b441-5353-8f14-ffe7ae749502")
-	)
-	(wire
-		(pts
-			(xy 78.74 60.96) (xy 76.2 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dec47837-3c89-5bbc-84f1-37cba3f6260a")
 	)
 	(wire
 		(pts
@@ -3379,16 +3229,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 101.6) (xy 73.66 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f33de945-7682-578f-841c-77bb7dafeabc")
-	)
-	(wire
-		(pts
 			(xy 317.5 123.19) (xy 317.5 133.35)
 		)
 		(stroke
@@ -3426,86 +3266,6 @@
 			(justify left bottom)
 		)
 		(uuid "44958c73-263b-5460-8b6f-8b4567300cc9")
-	)
-	(label "OLED_3"
-		(at 49.53 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "457478e0-3307-54b7-bb67-645070b551ef")
-	)
-	(label "OLED_4"
-		(at 83.82 107.95 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5fc9377b-41fa-5730-a684-fd587a907401")
-	)
-	(label "OLED_1"
-		(at 83.82 46.99 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7c977034-3c96-5adc-97e6-c32a5996f3fa")
-	)
-	(label "OLED_4"
-		(at 49.53 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8f6d9026-5db8-5183-ad73-0cb2ed3d1389")
-	)
-	(label "OLED_3"
-		(at 83.82 87.63 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b7bfb81f-7aa2-58e6-ab81-87ce98395fa5")
-	)
-	(label "OLED_2"
-		(at 83.82 67.31 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c6dd3d53-4ff2-5ba4-873e-1f00aa7c16ec")
-	)
-	(label "OLED_1"
-		(at 49.53 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d802f46a-48f2-5e14-985a-12630c9ca2e4")
-	)
-	(label "OLED_2"
-		(at 49.53 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e6c083f9-78a4-5263-8198-78d7b4f55d00")
 	)
 	(global_label "ENC_BTN"
 		(shape output)
@@ -3555,6 +3315,30 @@
 			)
 		)
 	)
+	(global_label "SDA"
+		(shape bidirectional)
+		(at 49.53 53.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "47d530f8-c852-404b-be25-4e0b0b3985ac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.53 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "SCL"
 		(shape bidirectional)
 		(at 129.54 133.35 270)
@@ -3600,6 +3384,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "SCL"
+		(shape bidirectional)
+		(at 49.53 50.8 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c649423-8dfc-468f-9399-dc0158383d2a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.53 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -3672,30 +3480,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "SCL"
-		(shape bidirectional)
-		(at 93.98 101.6 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "83c59a5b-97bd-4ff1-a4fb-d012537ab03c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.98 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -3795,30 +3579,6 @@
 			)
 		)
 	)
-	(global_label "SDA"
-		(shape bidirectional)
-		(at 93.98 81.28 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9611e10d-ba90-40fb-a13b-fc1cb2706f66")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.98 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "ENC_A"
 		(shape output)
 		(at 317.5 133.35 270)
@@ -3845,30 +3605,6 @@
 	)
 	(global_label "SDA"
 		(shape bidirectional)
-		(at 73.66 101.6 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cff475f1-3d2d-4e5d-ad98-57cb2dcb415f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.66 101.6 180)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "SDA"
-		(shape bidirectional)
 		(at 114.3 133.35 270)
 		(fields_autoplaced yes)
 		(effects
@@ -3880,30 +3616,6 @@
 		(uuid "dfac1061-78f2-4ddc-b505-37005019970f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 114.3 133.35 270)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "SCL"
-		(shape bidirectional)
-		(at 73.66 81.28 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ebe20806-f24e-4338-afeb-5280c7ec0fd6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.66 81.28 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4026,89 +3738,6 @@
 			(project "scale-v2"
 				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
 					(reference "R35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_3_Bridged12")
-		(at 83.82 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1ac03f50-b21d-5f51-9373-4062e8263e8e")
-		(property "Reference" "JP2"
-			(at 83.82 57.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "A-C bridged"
-			(at 83.82 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm"
-			(at 83.82 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 83.82 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "881631cf-7289-53ca-aea5-897112b53ef5")
-		)
-		(pin "2"
-			(uuid "4287faa3-766d-52e5-9ee6-c14cb9d587f6")
-		)
-		(pin "3"
-			(uuid "0d8bd6d6-ab48-551e-af48-e2a323af4ac8")
-		)
-		(instances
-			(project "scale-v2"
-				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
-					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -4278,89 +3907,6 @@
 			(project "scale-v2"
 				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
 					(reference "C23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_3_Bridged12")
-		(at 83.82 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2cc33c2b-7577-5160-9ca2-31ce4f88b7d2")
-		(property "Reference" "JP1"
-			(at 83.82 37.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "A-C bridged"
-			(at 83.82 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm"
-			(at 83.82 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 83.82 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6d1dbdda-0963-5b53-acc9-14fd86d39cef")
-		)
-		(pin "2"
-			(uuid "817af77f-84a2-5fa7-a370-e4d2561efbb7")
-		)
-		(pin "3"
-			(uuid "4ba0d08b-ba8e-50f3-b369-fe15d8f19c40")
-		)
-		(instances
-			(project "scale-v2"
-				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
-					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -4684,83 +4230,6 @@
 			(project "scale-v2"
 				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
 					(reference "#PWR83")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 91.44 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3e2aa64a-74e1-57d6-807f-48619ea75d46")
-		(property "Reference" "#PWR75"
-			(at 91.44 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 91.44 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 91.44 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2335946d-7fd5-5c17-8a3b-7a3428f72e20")
-		)
-		(instances
-			(project "scale-v2"
-				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
-					(reference "#PWR75")
 					(unit 1)
 				)
 			)
@@ -5340,7 +4809,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "EC11"
+		(property "Value" "EC11N"
 			(at 306.45 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5373,7 +4842,7 @@
 				)
 			)
 		)
-		(property "Description" "Rotary encoder with push button"
+		(property "Description" "Rotary encoder with push button, Alps EC11N1525404, 15 mm flat shaft (top 19.5 above the board), switch travel 1.5 mm"
 			(at 320.04 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -5384,7 +4853,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C470754"
+		(property "LCSC" "C470748"
 			(at 320.04 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -5414,83 +4883,6 @@
 			(project "scale-v2"
 				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
 					(reference "SW3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 76.2 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "63b7e16a-3949-5bba-b232-6adc004fd9ca")
-		(property "Reference" "#PWR72"
-			(at 76.2 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 76.2 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "32256c42-3c1e-5f2f-9ab2-2224e250156c")
-		)
-		(instances
-			(project "scale-v2"
-				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
-					(reference "#PWR72")
 					(unit 1)
 				)
 			)
@@ -5854,6 +5246,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 49.53 45.72 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79125c40-6619-47a1-a03b-df3a7f67ef7b")
+		(property "Reference" "#PWR72"
+			(at 49.53 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 54.73 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32256c42-3c1e-5f2f-9ab2-2224e250156c")
+		)
+		(instances
+			(project "scale-v2"
+				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
+					(reference "#PWR72")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 257.81 43.18 0)
 		(unit 1)
@@ -6086,90 +5555,13 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 91.44 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "930797c1-66aa-57f4-b4b7-2113f78c2b6e")
-		(property "Reference" "#PWR73"
-			(at 91.44 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 91.44 31.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 91.44 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 91.44 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 91.44 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5ffe1fce-af36-5938-90aa-23c2d58e8e2c")
-		)
-		(instances
-			(project "scale-v2"
-				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
-					(reference "#PWR73")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 39.37 48.26 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -6196,7 +5588,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+		(property "Footprint" "Connector_Wire:SolderWire-0.15sqmm_1x04_P4mm_D0.5mm_OD1.5mm"
 			(at 39.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6218,7 +5610,7 @@
 				)
 			)
 		)
-		(property "Description" "Display module pin row, soldered into the board"
+		(property "Description" "Solder holes for the 4 OLED module wires, no connector"
 			(at 39.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6323,89 +5715,6 @@
 			(project "scale-v2"
 				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
 					(reference "TP21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_3_Bridged12")
-		(at 83.82 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a2dbe65a-197b-518b-825e-f3bf6a1fc325")
-		(property "Reference" "JP3"
-			(at 83.82 77.88 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "A-C bridged"
-			(at 83.82 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm"
-			(at 83.82 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 83.82 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0ed1b890-a22b-5450-b68f-b2cac77096b1")
-		)
-		(pin "2"
-			(uuid "c4ca42f6-7c5a-59f9-a2de-57f1ef9f316c")
-		)
-		(pin "3"
-			(uuid "c298c44d-621d-57c9-aac9-b23fc9911af0")
-		)
-		(instances
-			(project "scale-v2"
-				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
-					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -6667,6 +5976,83 @@
 			(project "scale-v2"
 				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
 					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 49.53 48.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b89aaa36-19e5-491b-8e2c-abea3c1a5016")
+		(property "Reference" "#PWR74"
+			(at 49.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 54.73 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b56ad0b8-6555-5198-8f7d-85e719a96376")
+		)
+		(instances
+			(project "scale-v2"
+				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
+					(reference "#PWR74")
 					(unit 1)
 				)
 			)
@@ -7304,83 +6690,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 76.2 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d6470cb2-aee9-5bcc-b5cc-e7cf82d91013")
-		(property "Reference" "#PWR74"
-			(at 76.2 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 76.2 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 76.2 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 76.2 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b56ad0b8-6555-5198-8f7d-85e719a96376")
-		)
-		(instances
-			(project "scale-v2"
-				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
-					(reference "#PWR74")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 320.04 125.73 0)
 		(unit 1)
@@ -7452,89 +6761,6 @@
 			(project "scale-v2"
 				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
 					(reference "#PWR78")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_3_Bridged12")
-		(at 83.82 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e56f41ea-782d-510c-9b1b-2f539be00a43")
-		(property "Reference" "JP4"
-			(at 83.82 98.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "A-C bridged"
-			(at 83.82 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm"
-			(at 83.82 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 83.82 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7d4f3dd6-9996-5214-a4c5-8eb43251062b")
-		)
-		(pin "2"
-			(uuid "d45565c5-0377-5bbd-a9bf-0544516a7a75")
-		)
-		(pin "3"
-			(uuid "8fbfa3d9-6f98-55bd-9613-7e89d99a7490")
-		)
-		(instances
-			(project "scale-v2"
-				(path "/507a924a-0fca-5cae-86b1-bbe88f899113/c84ceec2-3196-4bf4-9ed6-d1ab1e09be14"
-					(reference "JP4")
 					(unit 1)
 				)
 			)
