@@ -17,38 +17,13 @@ void Display::drawOpener()
 {
     u8g.clearBuffer();
 
-    u8g.drawXBM(0, 0, chemex_width, chemex_height, chemex_bits);
-
-    u8g.setFont(u8g_font_10x20);
-    const static char *textLine1 = "Coffee";
-    const static char *textLine2 = "Scale";
-    int ascent = u8g.getAscent();
-    int width = u8g.getDisplayWidth();
-    int height = u8g.getDisplayHeight();
-
-    int remainingCenter = chemex_width + (width - chemex_width) / 2.0;
-
-    int textWidth = u8g.getStrWidth(textLine1);
-    int yy = 6 + ascent;
-    u8g.drawStr(remainingCenter - textWidth / 2.0, yy, textLine1);
-    yy += ascent + 4;
-    textWidth = u8g.getStrWidth(textLine2);
-    u8g.drawStr(remainingCenter - textWidth / 2.0, yy, textLine2);
-
-    u8g.setFont(u8g_font_7x13);
-    ascent = u8g.getAscent();
-    const static char *textLineUrl = "orlopau.dev";
-    const static char *textLineVersion = FIRMWARE_VERSION;
-    textWidth = u8g.getStrWidth(FIRMWARE_VERSION);
-
-    yy += ascent + 5;
-    textWidth = u8g.getStrWidth(textLineUrl);
-    u8g.drawStr(remainingCenter - textWidth / 2.0, yy, textLineUrl);
+    const int width = u8g.getDisplayWidth();
+    u8g.drawXBM((width - brewOsLogoWidth) / 2, 6, brewOsLogoWidth, brewOsLogoHeight, brewOsLogoBits);
 
     u8g.setFont(u8g_font_6x12);
-    ascent = u8g.getAscent();
-    textWidth = u8g.getStrWidth(textLineVersion);
-    u8g.drawStr(remainingCenter - textWidth / 2.0, height - 2, textLineVersion);
+    constexpr char company[] = "Extract Labs";
+    u8g.drawStr((width - u8g.getStrWidth(company)) / 2, 47, company);
+    u8g.drawStr((width - u8g.getStrWidth(FIRMWARE_VERSION)) / 2, u8g.getDisplayHeight() - 3, FIRMWARE_VERSION);
 
     u8gCanvas.flush();
 }

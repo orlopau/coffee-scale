@@ -1,6 +1,6 @@
 {
   "baseURL": "https://coffee-scale.orlopau.dev/",
-  "title": "Coffee Scale",
+  "title": "brewOS",
   "theme": "hextra",
   "enableRobotsTXT": true,
   "defaultContentLanguage": "en",
@@ -11,9 +11,9 @@
       "label": "English",
       "locale": "en-US",
       "weight": 1,
-      "title": "Coffee Scale",
+      "title": "brewOS",
       "params": {
-        "description": "A coffee scale with an espresso timer, shot detection and recipes, built on an ESP32."
+        "description": "The Extract Labs coffee scale runs brewOS, with an espresso timer, shot detection and recipes."
       },
       "menus": {
         "main": [
@@ -28,9 +28,9 @@
       "label": "Deutsch",
       "locale": "de-DE",
       "weight": 2,
-      "title": "Kaffeewaage",
+      "title": "brewOS",
       "params": {
-        "description": "Eine Kaffeewaage mit Espresso-Timer, Shot-Erkennung und Rezepten, gebaut mit einem ESP32."
+        "description": "Auf der Kaffeewaage von Extract Labs läuft brewOS mit Espresso-Timer, Shot-Erkennung und Rezepten."
       },
       "menus": {
         "main": [
@@ -57,7 +57,12 @@
     "goldmark": { "renderer": { "unsafe": true } }
   },
   "params": {
-    "navbar": { "displayTitle": true, "displayLogo": false, "width": "wide" },
+    "navbar": {
+      "displayTitle": false,
+      "displayLogo": true,
+      "width": "wide",
+      "logo": { "path": "brand/brew-os-logo-black.svg", "dark": "brand/brew-os-logo-white.svg", "width": 120, "height": 30 }
+    },
     "theme": { "default": "system", "displayToggle": true },
     "footer": { "enable": true, "displayCopyright": false, "displayPoweredBy": false, "width": "normal" },
     "displayUpdatedDate": false,

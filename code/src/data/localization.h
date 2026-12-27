@@ -68,7 +68,7 @@
 #define WIFI_UNAVAILABLE "WLAN startet nicht."
 
 // the setup page, pasted into JavaScript strings: no " or \ in these
-#define PAGE_TITLE "Kaffeewaage WLAN"
+#define PAGE_TITLE "brewOS WLAN"
 #define PAGE_NETWORK "Netzwerk"
 #define PAGE_SEARCHING "Suche Netzwerke..."
 #define PAGE_OTHER "Anderes Netzwerk..."
@@ -199,7 +199,7 @@
 #define WIFI_UNAVAILABLE "Wi-Fi doesn't start."
 
 // the setup page, pasted into JavaScript strings: no " or \ in these
-#define PAGE_TITLE "Coffee Scale Wi-Fi"
+#define PAGE_TITLE "brewOS Wi-Fi"
 #define PAGE_NETWORK "Network"
 #define PAGE_SEARCHING "Searching for networks..."
 #define PAGE_OTHER "Other network..."

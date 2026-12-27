@@ -1,11 +1,16 @@
-# Coffee-Scale
+# Extract Labs Coffee Scale
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/static/brand/brew-os-logo-white.svg">
+  <img src="docs/static/brand/brew-os-logo-black.svg" alt="brewOS" width="200">
+</picture>
 
 [![Release Build](https://github.com/orlopau/coffee-scale/actions/workflows/pio_deploy.yaml/badge.svg)](https://github.com/orlopau/coffee-scale/actions/workflows/pio_deploy.yaml)
 [![CI Tests](https://github.com/orlopau/coffee-scale/actions/workflows/pio_test.yaml/badge.svg?branch=master)](https://github.com/orlopau/coffee-scale/actions/workflows/pio_test.yaml)
 
 ---
 
-This project contains the schematics, code and 3D models for a coffee scale based on an ESP32.
+brewOS is the software for the Extract Labs coffee scale. This project contains the schematics, code and 3D models for the ESP32-based scale.
 
 <img src="docs/img/3d.png" width="500">
 

@@ -1,5 +1,5 @@
 ---
-title: Coffee Scale
+title: brewOS
 layout: hextra-home
 ---
 
@@ -11,7 +11,7 @@ layout: hextra-home
 
 <div class="hx:mb-12">
 {{< hextra/hero-subtitle >}}
-  Weighs your coffee, times espresso shots by itself&nbsp;<br class="hx:sm:block hx:hidden" />and walks you through pour-over recipes, step by step.
+  brewOS powers the Extract Labs coffee scale. It weighs your coffee, times espresso shots automatically and walks you through pour-over recipes.
 {{< /hextra/hero-subtitle >}}
 </div>
 
