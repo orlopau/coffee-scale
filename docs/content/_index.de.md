@@ -1,5 +1,5 @@
 ---
-title: Kaffeewaage
+title: brewOS
 layout: hextra-home
 ---
 
@@ -11,7 +11,7 @@ layout: hextra-home
 
 <div class="hx:mb-12">
 {{< hextra/hero-subtitle >}}
-  Wiegt deinen Kaffee, stoppt Espresso-Shots von selbst&nbsp;<br class="hx:sm:block hx:hidden" />und führt dich Schritt für Schritt durch Filterkaffee-Rezepte.
+  brewOS läuft auf der Kaffeewaage von Extract Labs. Es wiegt deinen Kaffee, misst automatisch die Bezugszeit und führt dich durch Filterkaffee-Rezepte.
 {{< /hextra/hero-subtitle >}}
 </div>
 
